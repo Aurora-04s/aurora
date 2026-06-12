@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+cryptography
+redis
+oss2
+python-jose[cryptography]
+bcrypt
+python-multipart
+pydantic[email]
+pydantic-settings
+httpx
+aliyun-python-sdk-core
