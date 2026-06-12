@@ -39,7 +39,7 @@ export default defineComponent({
     const { t } = useI18n()
     const router = useRouter()
     const tools = [
-      { key: 'ocr', icon: '📝', path: '/toolbox/ocr', desc: t('titles.ocr_desc') }
+      { key: 'ocr', icon: '', path: '/toolbox/ocr', desc: t('titles.ocr_desc') }
     ]
     const go = (path: string) => router.push(path)
     return { t, tools, go }

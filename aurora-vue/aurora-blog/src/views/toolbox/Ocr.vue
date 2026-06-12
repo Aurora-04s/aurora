@@ -11,6 +11,7 @@
             <div class="upload-area" @drop.prevent="onDrop" @dragover.prevent @click="openFilePicker">
               <input ref="fileInput" type="file" accept="image/*" style="display:none" @change="onFileSelected" />
               <div v-if="!previewUrl" class="upload-placeholder">
+                <div class="upload-icon"></div>
                 <div>{{ t('ocr.click_or_drop') }}</div>
               </div>
               <img v-else :src="previewUrl" class="preview-img" />

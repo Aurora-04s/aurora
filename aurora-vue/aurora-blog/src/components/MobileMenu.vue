@@ -65,7 +65,7 @@
         </span>
         <span class="relative z-50" v-else>{{ route.name }}</span>
         <DropdownMenu expand>
-          <DropdownItem v-for="sub in route.children" :key="sub.path" :name="sub.path">
+          <DropdownItem v-for="sub in route.children" :key="sub.path" :name="sub.path" @click="pushPage(sub.path)">
             <span class="relative z-50" v-if="$i18n.locale === 'cn' && sub.i18n.cn">
               {{ sub.i18n.cn }}
             </span>
