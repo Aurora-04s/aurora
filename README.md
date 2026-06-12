@@ -2,7 +2,7 @@
 
 Aurora 是一个基于 **FastAPI + Vue.js** 构建的现代化个人博客系统，采用前后端分离架构，支持 Docker 一键部署。项目代码完全开源，适合作为个人博客、技术文档站点或学习全栈开发的参考项目。
 
-前端样式来源GitHub：[https://github.com/anomalyco/aurora](https://github.com/anomalyco/aurora)
+前端样式来源GitHub：[https://github.com/auroral-ui/hexo-theme-aurora](https://github.com/auroral-ui/hexo-theme-aurora)
 
 ---
 
