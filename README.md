@@ -31,7 +31,7 @@ Aurora 是一个基于 **FastAPI + Vue.js** 构建的现代化个人博客系统
 |------|----------|
 | 容器化 | Docker Compose |
 | 反向代理 | Nginx |
-| 云服务器 | 阿里云 ECS (CentOS) |
+| 云服务器 | 阿里云 ECS (Ubuntu) |
 | SSL | 宝塔面板 Let's Encrypt |
 
 ---
